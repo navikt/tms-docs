@@ -25,8 +25,8 @@ importers:
         specifier: 0.9.12
         version: 0.9.12(prettier@3.9.6)(typescript@6.0.3)
       starlight-links-validator:
-        specifier: 0.27.1
-        version: 0.27.1(@astrojs/starlight@0.43.2(astro@7.4.14(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.4.14(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@10.2.2)
+        specifier: 0.27.2
+        version: 0.27.2(@astrojs/starlight@0.43.2(astro@7.4.14(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.4.14(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@10.2.2)
       typescript:
         specifier: 6.0.3
         version: 6.0.3
@@ -1889,8 +1889,8 @@ packages:
   space-separated-tokens@2.0.2:
     resolution: {integrity: sha512-PEGlAwrG8yXGXRjW32fGbg66JAlOAwbObuqVoJpv/mRgoWDQfgH1wDPvtzWyUSNAXBGSk8h755YDbbcEy3SH2Q==}
 
-  starlight-links-validator@0.27.1:
-    resolution: {integrity: sha512-NMAEEjVR50oyeJNiQyUwfH2D0Zlp12W1n2XFilMprVW2GnUuBMBW7savItDo8zlBOZ0qHOJJ71Hm7u6TETymmA==}
+  starlight-links-validator@0.27.2:
+    resolution: {integrity: sha512-GgypMPmVcKfwIKKgOQXaCFWxOxF06uAaSSGLDjz8ymSue7Q3uLfg8qTvcqZKL0fmL04muoe2No3sZDvytETjrg==}
     peerDependencies:
       '@astrojs/starlight': '>=0.42.0'
       astro: '>=7.2.10'
@@ -4346,7 +4346,7 @@ snapshots:
 
   space-separated-tokens@2.0.2: {}
 
-  starlight-links-validator@0.27.1(@astrojs/starlight@0.43.2(astro@7.4.14(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.4.14(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@10.2.2):
+  starlight-links-validator@0.27.2(@astrojs/starlight@0.43.2(astro@7.4.14(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.4.14(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@10.2.2):
     dependencies:
       '@astrojs/markdown-satteri': 0.4.10
       '@astrojs/starlight': 0.43.2(astro@7.4.14(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
