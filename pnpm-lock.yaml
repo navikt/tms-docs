@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@astrojs/node':
-        specifier: 11.2.0
-        version: 11.2.0(astro@7.5.1(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@10.2.2)
+        specifier: 11.2.1
+        version: 11.2.1(astro@7.5.1(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@10.2.2)
       '@astrojs/starlight':
         specifier: 0.43.3
         version: 0.43.3(astro@7.5.1(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
@@ -152,8 +152,8 @@ packages:
       '@astrojs/markdown-remark':
         optional: true
 
-  '@astrojs/node@11.2.0':
-    resolution: {integrity: sha512-uWqeaFlf/nHzxaP7locdB3AcLjCleGonbaSzRvWO1apqRs7wnkcUa9ChJYJzIVmsvGpI6N3NFtsBrkL3Ryd1EQ==}
+  '@astrojs/node@11.2.1':
+    resolution: {integrity: sha512-RFF+GlaQOzCjaGSXYa/xqhoY38i/Cauqnvwm5yNk6lPxCoArvQAfPkfi4mNcvxKBqOf/VUMBDOG3NspT4+6E5A==}
     peerDependencies:
       astro: ^7.5.0
 
@@ -2570,7 +2570,7 @@ snapshots:
       astro: 7.5.1(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1)
       es-module-lexer: 3.0.5
 
-  '@astrojs/node@11.2.0(astro@7.5.1(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@10.2.2)':
+  '@astrojs/node@11.2.1(astro@7.5.1(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@10.2.2)':
     dependencies:
       '@astrojs/internal-helpers': 0.14.0
       astro: 7.5.1(@types/node@24.13.3)(esbuild@0.28.1)(yaml@2.9.1)
